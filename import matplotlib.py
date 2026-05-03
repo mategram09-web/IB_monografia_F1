@@ -7,15 +7,14 @@ G = 9.81
 RHO = 1.225            
 AREA_ALA = 0.67       
 MU = 1.7               
-FUERZA_MOTOR = 6500 # Ajustada para alcanzar 350 km/h con carga aerodinámica
-V_META_KMH = 300.0
+FUERZA_MOTOR = 6546.97 # Ajustada para alcanzar 350 km/h con carga aerodinámica
+V_META_KMH = 356.4
 V_META_MS = V_META_KMH / 3.6 
 DT =  0.005               
 
 # Aerodinámica Base F1 (Cuerpo y fondo plano)
-CD_BASE = 1.50
-CL_BASE = 2.50 
-
+CD_BASE = 1.56
+CL_BASE = 2.50
 # 2. DATOS DE ABBOTT (NACA 4412)
 datos_perfil = {
     0: (0.41, 0.0070), 2: (0.62, 0.0075), 4: (0.83, 0.0082),
@@ -63,7 +62,7 @@ for angulo, (cl_p, cd_p) in datos_perfil.items():
         historial_v.append(v * 3.6)
         historial_t.append(t)
         
-        if t > 25: break # Seguridad
+        if t > 50: break # Seguridad
 
     # Solo guardamos si alcanzó la meta o se estabilizó
     resumen_resultados.append((angulo, t, x, v * 3.6))
