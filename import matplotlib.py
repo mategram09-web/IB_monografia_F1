@@ -10,7 +10,7 @@ MU = 1.7
 FUERZA_MOTOR = 6500 # Ajustada para alcanzar 350 km/h con carga aerodinámica
 V_META_KMH = 300.0
 V_META_MS = V_META_KMH / 3.6 
-DT = 0.005             
+DT =  0.005               
 
 # Aerodinámica Base F1 (Cuerpo y fondo plano)
 CD_BASE = 1.50
